@@ -1,6 +1,8 @@
 //Specific files
 /Ignore
 /src/StarterClient/FileRelated/PathDatabase.txt
+node_modules/
 
 //File Extentions
 .env
+
